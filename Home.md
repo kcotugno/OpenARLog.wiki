@@ -24,7 +24,7 @@ The UI will be designed to be as simple and compact as possible, nothing elabora
 
 ## Further Technical Details
 
-The program will be written in C# using WPF for UI, and SQLite for data storage.
+The program will be written in C# using WPF for the UI, and SQLite for data storage.
 
 73s,
 
