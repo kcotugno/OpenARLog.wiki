@@ -20,7 +20,7 @@ SQLite will also be used to store the QSOs of the logging station. The fields wh
 
 ### UI Design
 
-The UI will be designed to be as simple and compact as possible, nothing elaborate or bloated. The first commit will the basics which will be need to use the software for logging. More features will be added as the project matures.
+The UI will be designed to be as simple and compact as possible, nothing elaborate or bloated. The first commit will include the bare minimum to use the software for logging. More features will be added as the project matures.
 
 ## Further Technical Details
 
