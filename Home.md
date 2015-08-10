@@ -4,7 +4,7 @@
 
 ## Overview
 
-Following the initial README commits, much works has been put into designing the structure for two different database. Also the UI design has also been coming along.
+Following the initial README commits, much works has been put into designing the structure for two different databases. Also the UI design has also been coming along.
 
 ## Databases
 
